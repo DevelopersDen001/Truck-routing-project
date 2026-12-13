@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Weather-Aware Truck Routing (React + Django)
 Pick an origin, destination, departure time and load weight. The app builds 3 truck routes, forecasts the weather
 at the time the truck reaches each checkpoint, scores the risk with the assessment's rules and recommends a route.
