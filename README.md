@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Weather-Aware Truck Routing (React + Django)
 Pick an origin, destination, departure time and load weight. The app builds 3 truck routes, forecasts the weather
 at the time the truck reaches each checkpoint, scores the risk with the assessment's rules and recommends a route.
@@ -44,3 +45,6 @@ ETAs use the routing API's truck durations (no hours-of-service breaks).
     backend/trucking/services/  risk.py, sampling.py, weather.py, routing.py, recommend.py, demo.py
     backend/trucking/views.py   API endpoints
     frontend/src/               App.jsx, api.js, constants.js, styles.css, components/
+=======
+# Truck-routing-project
+>>>>>>> 71ab5d9ce70610c13580656f35c6ba89b4e863c5
